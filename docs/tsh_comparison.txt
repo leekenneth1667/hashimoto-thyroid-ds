@@ -1,0 +1,24 @@
+TSH COMPARISON: HYPOTHYROID-RELATED VS NEGATIVE
+
+GROUP SUMMARIES
+                           n  median     q1    q3     iqr
+group
+Negative                2296     1.2  0.348   2.2   1.853
+Hypothyroidism-related   220    12.0  8.450  34.0  25.550
+
+MANN-WHITNEY U TEST
+Test: Two-sided Mann-Whitney U
+U statistic: 497700.500
+P-value: 2.1039e-125
+Cliff's delta: 0.9706
+Significance threshold: 0.05
+Statistically significant difference at alpha = 0.05.
+
+INTERPRETATION NOTES
+The test compares the distributions of two independent groups.
+Cliff's delta measures the direction and magnitude of their difference.
+Positive Cliff's delta indicates higher TSH values in the
+hypothyroidism-related group relative to the negative group.
+The test does not necessarily represent a test of medians alone.
+This is an exploratory association, not evidence of causation.
+Diagnostic classifications may incorporate thyroid laboratory results.

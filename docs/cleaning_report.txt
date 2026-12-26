@@ -1,0 +1,57 @@
+THYROID DATA CLEANING REPORT
+
+Original observations: 2,800
+Processed observations: 2,800
+Processed columns: 29
+Invalid ages flagged: 1
+Missing values after cleaning: 1,757
+
+REMOVED COLUMNS
+tbg_measured
+tbg
+
+FLAGGED AGE OBSERVATIONS
+source_record_id  age diagnosis
+             861  455  negative
+
+DIAGNOSTIC CLASS COUNTS
+diagnosis
+negative                   2580
+compensated hypothyroid     154
+primary hypothyroid          64
+secondary hypothyroid         2
+
+MISSING VALUES BY FIELD
+                           missing_count  missing_percent
+age                                    2              0.1
+sex                                  110              3.9
+on_thyroxine                           0              0.0
+query_on_thyroxine                     0              0.0
+on_antithyroid_medication              0              0.0
+sick                                   0              0.0
+pregnant                               0              0.0
+thyroid_surgery                        0              0.0
+i131_treatment                         0              0.0
+query_hypothyroid                      0              0.0
+query_hyperthyroid                     0              0.0
+lithium                                0              0.0
+goitre                                 0              0.0
+tumor                                  0              0.0
+hypopituitary                          0              0.0
+psych                                  0              0.0
+tsh_measured                           0              0.0
+tsh                                  284             10.1
+t3_measured                            0              0.0
+t3                                   585             20.9
+tt4_measured                           0              0.0
+tt4                                  184              6.6
+t4u_measured                           0              0.0
+t4u                                  297             10.6
+fti_measured                           0              0.0
+fti                                  295             10.5
+referral_source                        0              0.0
+diagnosis                              0              0.0
+source_record_id                       0              0.0
+
+OUTPUT COLUMNS
+age, sex, on_thyroxine, query_on_thyroxine, on_antithyroid_medication, sick, pregnant, thyroid_surgery, i131_treatment, query_hypothyroid, query_hyperthyroid, lithium, goitre, tumor, hypopituitary, psych, tsh_measured, tsh, t3_measured, t3, tt4_measured, tt4, t4u_measured, t4u, fti_measured, fti, referral_source, diagnosis, source_record_id

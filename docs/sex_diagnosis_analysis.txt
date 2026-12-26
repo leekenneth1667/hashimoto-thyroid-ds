@@ -1,0 +1,38 @@
+SEX AND DIAGNOSTIC CLASSIFICATION ANALYSIS
+
+Observations included: 2,690
+Observations excluded due to missing sex: 110
+
+CONTINGENCY TABLE
+diagnostic_group  Negative  Hypothyroidism-related
+sex
+F                     1672                     158
+M                      807                      53
+
+WITHIN-SEX PERCENTAGES
+diagnostic_group  Negative  Hypothyroidism-related
+sex
+F                    91.37                    8.63
+M                    93.84                    6.16
+
+EXPECTED COUNTS
+   Negative  Hypothyroidism-related
+F   1686.46                  143.54
+M    792.54                   67.46
+
+STATISTICAL TEST
+Test: Pearson chi-square test
+Chi-square statistic: 4.9422
+P-value: 0.0262088
+Chi-square reference degrees of freedom: 1
+Cramer's V: 0.0429
+Minimum expected count: 67.46
+Significance threshold: 0.05
+
+INTERPRETATION NOTES
+The analysis examines association within this clinical dataset.
+It does not estimate general-population disease prevalence.
+Missing sex observations were excluded from this analysis only.
+Original diagnostic classifications remain unchanged in the CSV.
+Cramer's V describes the association strength using the
+Pearson chi-square statistic.

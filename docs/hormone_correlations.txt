@@ -1,0 +1,32 @@
+THYROID HORMONE CORRELATION ANALYSIS
+
+SPEARMAN CORRELATION COEFFICIENTS
+       tsh     t3    tt4    t4u    fti
+tsh  1.000 -0.239 -0.343  0.071 -0.399
+t3  -0.239  1.000  0.423  0.448  0.114
+tt4 -0.343  0.423  1.000  0.423  0.746
+t4u  0.071  0.448  0.423  1.000 -0.199
+fti -0.399  0.114  0.746 -0.199  1.000
+
+PAIRWISE COMPLETE OBSERVATION COUNTS
+      tsh    t3   tt4   t4u   fti
+tsh  2516  2143  2493  2385  2387
+t3   2143  2215  2189  2078  2080
+tt4  2493  2189  2616  2502  2503
+t4u  2385  2078  2502  2503  2503
+fti  2387  2080  2503  2503  2505
+
+METHOD
+Spearman rank correlation was used to examine monotonic associations.
+Each variable pair uses observations with both measurements available.
+Sample sizes therefore vary between variable pairs.
+Missing measurements were not imputed.
+
+INTERPRETATION NOTES
+Positive coefficients indicate positive associations.
+Negative coefficients indicate inverse associations.
+Correlation does not establish causation.
+FTI and other thyroid measurements may be mathematically related.
+Correlation coefficients are descriptive; individual significance
+tests were not performed.
+The analysis is exploratory and does not establish Hashimoto's disease.

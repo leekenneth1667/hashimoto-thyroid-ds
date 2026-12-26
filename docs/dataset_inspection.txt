@@ -1,0 +1,55 @@
+Observations: 2,800
+Original fields: 30
+Fields after parsing: 31
+Missing values: 4,556
+
+First five observations:
+age sex on_thyroxine query_on_thyroxine on_antithyroid_medication sick pregnant thyroid_surgery i131_treatment query_hypothyroid query_hyperthyroid lithium goitre tumor hypopituitary psych tsh_measured  tsh t3_measured   t3 tt4_measured tt4 t4u_measured  t4u fti_measured  fti tbg_measured  tbg referral_source diagnosis source_record_id
+ 41   F            f                  f                         f    f        f               f              f                 f                  f       f      f     f             f     f            t  1.3           t  2.5            t 125            t 1.14            t  109            f <NA>            SVHC  negative             3733
+ 23   F            f                  f                         f    f        f               f              f                 f                  f       f      f     f             f     f            t  4.1           t    2            t 102            f <NA>            f <NA>            f <NA>           other  negative             1442
+ 46   M            f                  f                         f    f        f               f              f                 f                  f       f      f     f             f     f            t 0.98           f <NA>            t 109            t 0.91            t  120            f <NA>           other  negative             2965
+ 70   F            t                  f                         f    f        f               f              f                 f                  f       f      f     f             f     f            t 0.16           t  1.9            t 175            f <NA>            f <NA>            f <NA>           other  negative              806
+ 70   F            f                  f                         f    f        f               f              f                 f                  f       f      f     f             f     f            t 0.72           t  1.2            t  61            t 0.87            t   70            f <NA>             SVI  negative             2807
+
+Missing values by field:
+age                             1
+sex                           110
+on_thyroxine                    0
+query_on_thyroxine              0
+on_antithyroid_medication       0
+sick                            0
+pregnant                        0
+thyroid_surgery                 0
+i131_treatment                  0
+query_hypothyroid               0
+query_hyperthyroid              0
+lithium                         0
+goitre                          0
+tumor                           0
+hypopituitary                   0
+psych                           0
+tsh_measured                    0
+tsh                           284
+t3_measured                     0
+t3                            585
+tt4_measured                    0
+tt4                           184
+t4u_measured                    0
+t4u                           297
+fti_measured                    0
+fti                           295
+tbg_measured                    0
+tbg                          2800
+referral_source                 0
+diagnosis                       0
+source_record_id                0
+
+Diagnostic class counts:
+diagnosis
+negative                   2580
+compensated hypothyroid     154
+primary hypothyroid          64
+secondary hypothyroid         2
+
+Column names:
+age, sex, on_thyroxine, query_on_thyroxine, on_antithyroid_medication, sick, pregnant, thyroid_surgery, i131_treatment, query_hypothyroid, query_hyperthyroid, lithium, goitre, tumor, hypopituitary, psych, tsh_measured, tsh, t3_measured, t3, tt4_measured, tt4, t4u_measured, t4u, fti_measured, fti, tbg_measured, tbg, referral_source, diagnosis, source_record_id

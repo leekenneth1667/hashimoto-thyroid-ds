@@ -1,0 +1,33 @@
+THYROID HORMONE COMPARISON BY RECORDED SEX
+
+Hypothyroidism-related observations: 220
+Eligible observations with recorded sex: 211
+Hypothyroidism-related observations excluded due to missing sex: 9
+Observations missing sex across the full dataset: 110
+
+GROUP SUMMARIES
+               n  median     q1      q3   iqr
+hormone sex
+tsh     F    158    12.0   8.60   34.00  25.4
+        M     53    12.0   8.00   33.00  25.0
+tt4     F    156    82.5  62.75   98.25  35.5
+        M     52    83.0  47.00  101.00  54.0
+
+MANN-WHITNEY U TESTS
+         female_n  male_n  u_statistic  raw_pvalue  cliffs_delta  holm_adjusted_pvalue
+hormone
+tsh           158      53       4357.0    0.659311      0.040602                   1.0
+tt4           156      52       4262.0    0.584524      0.050789                   1.0
+
+METHOD
+Female and male measurements were compared using two-sided
+Mann-Whitney U tests.
+Cliff's delta describes the direction and magnitude of differences.
+Holm adjustment was applied across the two hormone comparisons.
+
+INTERPRETATION NOTES
+Positive Cliff's delta means female measurements tend to be higher.
+Negative Cliff's delta means male measurements tend to be higher.
+The tests compare distributions, not necessarily medians alone.
+Observations with missing recorded sex were excluded.
+The analysis is observational and does not establish causation.

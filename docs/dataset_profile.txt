@@ -1,0 +1,202 @@
+THYROID DATASET PROFILE
+
+Observations: 2,800
+Original fields: 30
+Fields after parsing: 31
+Total missing values: 4,556
+
+DIAGNOSTIC CLASS DISTRIBUTION
+diagnosis
+negative                   2580
+compensated hypothyroid     154
+primary hypothyroid          64
+secondary hypothyroid         2
+
+MISSING VALUES BY FIELD
+                           missing_count  missing_percent
+tbg                                 2800            100.0
+t3                                   585             20.9
+t4u                                  297             10.6
+fti                                  295             10.5
+tsh                                  284             10.1
+tt4                                  184              6.6
+sex                                  110              3.9
+age                                    1              0.0
+i131_treatment                         0              0.0
+thyroid_surgery                        0              0.0
+on_thyroxine                           0              0.0
+query_on_thyroxine                     0              0.0
+on_antithyroid_medication              0              0.0
+sick                                   0              0.0
+pregnant                               0              0.0
+hypopituitary                          0              0.0
+tumor                                  0              0.0
+goitre                                 0              0.0
+lithium                                0              0.0
+query_hyperthyroid                     0              0.0
+query_hypothyroid                      0              0.0
+t3_measured                            0              0.0
+psych                                  0              0.0
+t4u_measured                           0              0.0
+tt4_measured                           0              0.0
+tsh_measured                           0              0.0
+fti_measured                           0              0.0
+tbg_measured                           0              0.0
+referral_source                        0              0.0
+diagnosis                              0              0.0
+source_record_id                       0              0.0
+
+NUMERICAL VARIABLE SUMMARY
+      count     mean     std    min   25%    50%    75%    max
+age  2799.0   51.844  20.461    1.0  36.0   54.0   67.0  455.0
+tsh  2516.0    4.672  21.449  0.005  0.44    1.4    2.6  478.0
+t3   2215.0    2.025   0.825   0.05   1.6    2.0    2.4   10.6
+tt4  2616.0  109.072  35.392    2.0  88.0  104.0  125.0  430.0
+t4u  2503.0    0.998   0.194   0.31  0.88   0.98   1.08   2.12
+fti  2505.0  110.788  32.884    2.0  93.0  107.0  124.0  395.0
+tbg     0.0     <NA>    <NA>   <NA>  <NA>   <NA>   <NA>   <NA>
+
+INVALID NUMERICAL VALUES
+age    0
+tsh    0
+t3     0
+tt4    0
+t4u    0
+fti    0
+tbg    0
+
+UNEXPECTED CATEGORICAL VALUES
+None found
+
+MEASUREMENT INDICATOR CHECKS
+tsh_measured / tsh: measured but missing value = 0, not measured but value present = 0, missing indicator = 0
+t3_measured / t3: measured but missing value = 0, not measured but value present = 0, missing indicator = 0
+tt4_measured / tt4: measured but missing value = 0, not measured but value present = 0, missing indicator = 0
+t4u_measured / t4u: measured but missing value = 0, not measured but value present = 0, missing indicator = 0
+fti_measured / fti: measured but missing value = 0, not measured but value present = 0, missing indicator = 0
+tbg_measured / tbg: measured but missing value = 0, not measured but value present = 0, missing indicator = 0
+
+CATEGORICAL VARIABLE DISTRIBUTIONS
+
+sex:
+sex
+F       1830
+M        860
+<NA>     110
+
+on_thyroxine:
+on_thyroxine
+f    2470
+t     330
+
+query_on_thyroxine:
+query_on_thyroxine
+f    2760
+t      40
+
+on_antithyroid_medication:
+on_antithyroid_medication
+f    2766
+t      34
+
+sick:
+sick
+f    2690
+t     110
+
+pregnant:
+pregnant
+f    2759
+t      41
+
+thyroid_surgery:
+thyroid_surgery
+f    2761
+t      39
+
+i131_treatment:
+i131_treatment
+f    2752
+t      48
+
+query_hypothyroid:
+query_hypothyroid
+f    2637
+t     163
+
+query_hyperthyroid:
+query_hyperthyroid
+f    2627
+t     173
+
+lithium:
+lithium
+f    2786
+t      14
+
+goitre:
+goitre
+f    2775
+t      25
+
+tumor:
+tumor
+f    2729
+t      71
+
+hypopituitary:
+hypopituitary
+f    2799
+t       1
+
+psych:
+psych
+f    2665
+t     135
+
+tsh_measured:
+tsh_measured
+t    2516
+f     284
+
+t3_measured:
+t3_measured
+t    2215
+f     585
+
+tt4_measured:
+tt4_measured
+t    2616
+f     184
+
+t4u_measured:
+t4u_measured
+t    2503
+f     297
+
+fti_measured:
+fti_measured
+t    2505
+f     295
+
+tbg_measured:
+tbg_measured
+f    2800
+
+referral_source:
+referral_source
+other    1632
+SVI       771
+SVHC      275
+STMW       91
+SVHD       31
+
+diagnosis:
+diagnosis
+negative                   2580
+compensated hypothyroid     154
+primary hypothyroid          64
+secondary hypothyroid         2
+
+DATASET COLUMNS
+age, sex, on_thyroxine, query_on_thyroxine, on_antithyroid_medication, sick, pregnant, thyroid_surgery, i131_treatment, query_hypothyroid, query_hyperthyroid, lithium, goitre, tumor, hypopituitary, psych, tsh_measured, tsh, t3_measured, t3, tt4_measured, tt4, t4u_measured, t4u, fti_measured, fti, tbg_measured, tbg, referral_source, diagnosis, source_record_id
