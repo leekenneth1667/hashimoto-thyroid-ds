@@ -23,7 +23,7 @@
 
 ## Project Overview
 
-This project analyzes a publicly available dataset from the UCI Machine Learning Repository to investigate associations between thyroid function and hypothyroidism. Thyroid-stimulating hormone (TSH), thyroid hormone measurements, and recorded sex are analyzed using statistical methods learned from Columbia Science Honors Program's Introduction to Biotechnology course to examine differences between diagnostic groups, relationships among hormone measurements, and patterns within the hypothyroidism-related group.
+This project analyzes a publicly available dataset from the UCI Machine Learning Repository to investigate associations between thyroid function and hypothyroidism. Thyroid-stimulating hormone (TSH), thyroid hormone measurements, and recorded sex are analyzed using statistical methods learned from Columbia Science Honors Program's Introduction to Quantitative Biotechnology course to examine differences between diagnostic groups, relationships among hormone measurements, and patterns within the hypothyroidism-related group.
 
 Information relating to Hashimoto’s thyroiditis may also assist in understanding this analysis. However, information regarding whether or not individuals have Hashimoto’s and information regarding thyroid autoantibodies are not included in the dataset. Consequently, individuals with autoimmune related thyroid disorders are not recognized or identified, and instead this project investigates patterns associated with hypothyroidism.
 
@@ -102,10 +102,21 @@ These results should not be interpreted as proof that the groups are equivalent.
 
 The analysis scripts generate four figures:
 
-- `fig1_tsh_by_diagnosis.png` — TSH distributions by diagnostic group.
-- `fig2_hormone_correlations.png` — Spearman correlation heatmap.
-- `fig3_diagnosis_by_sex.png` — Diagnostic classification by recorded sex.
-- `fig4_hormones_by_sex.png` — TSH and TT4 comparisons by recorded sex within the hypothyroidism-related group.
+### Figure 1. TSH Distributions by Diagnostic Group
+
+![TSH distributions by diagnosis](figures/fig1_tsh_by_diagnosis.png)
+
+### Figure 2. Spearman Hormone Correlation Heatmap
+
+![Hormone correlation heatmap](figures/fig2_hormone_correlations.png)
+
+### Figure 3. Diagnostic Classification by Recorded Sex
+
+![Diagnostic classification by recorded sex](figures/fig3_diagnosis_by_sex.png)
+
+### Figure 4. Thyroid Hormone Measurements by Recorded Sex
+
+![TSH and TT4 comparisons by recorded sex](figures/fig4_hormones_by_sex.png)
 
 The figures are saved in the `figures/` directory.
 
